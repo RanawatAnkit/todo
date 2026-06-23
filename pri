@@ -1,1 +1,0 @@
-mongodb+srv://ankit:<db_password>@todo.bhku7z2.mongodb.net/
